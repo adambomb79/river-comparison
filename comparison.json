@@ -1,10 +1,9 @@
 {
-  "generated_at": "2026-12-04T14:15:14.161203Z",
+  "generated_at": "2026-12-05T15:07:57.047239Z",
   "site": "05283500",
   "parameter": "00065",
   "days": 14,
   "labels": [
-    "11/21",
     "11/22",
     "11/23",
     "11/24",
@@ -17,42 +16,42 @@
     "12/1",
     "12/2",
     "12/3",
-    "12/4"
+    "12/4",
+    "12/5"
   ],
   "avg": [
-    4.55,
-    4.55,
-    4.56,
-    4.58,
-    4.57,
+    4.52,
+    4.5,
+    4.54,
+    4.5,
+    4.44,
+    4.48,
+    4.38,
+    4.39,
+    4.42,
     4.49,
-    4.5,
     4.4,
-    4.4,
-    4.46,
-    4.59,
-    4.5,
-    4.58,
-    4.68
+    4.48,
+    4.54,
+    4.42
   ],
   "min": [
-    4.42,
     4.39,
     4.37,
     4.38,
-    4.38,
+    4.35,
     4.31,
     4.3,
     4.22,
     4.26,
-    4.39,
-    4.4,
-    4.41,
-    4.45,
-    4.45
+    4.33,
+    4.28,
+    4.21,
+    4.29,
+    4.28,
+    4.27
   ],
   "max": [
-    4.68,
     4.71,
     4.75,
     4.79,
@@ -65,35 +64,38 @@
     4.78,
     4.59,
     4.71,
-    4.9
+    4.9,
+    4.54
   ],
-  "successes": 2,
-  "failures": 1,
+  "successes": 3,
+  "failures": 0,
   "window_details": [
     {
       "years_back": 1,
-      "status": "failed",
-      "error": "<urlopen error [Errno 104] Connection reset by peer>",
-      "start": "2025-11-21",
-      "end": "2025-12-04"
+      "status": "ok",
+      "points": 1341,
+      "daily_points": 14,
+      "start": "2025-11-22",
+      "end": "2025-12-05",
+      "url": "https://waterservices.usgs.gov/nwis/iv/?format=json&sites=05283500&parameterCd=00065&startDT=2025-11-22&endDT=2025-12-05"
     },
     {
       "years_back": 2,
       "status": "ok",
       "points": 1334,
       "daily_points": 14,
-      "start": "2024-11-21",
-      "end": "2024-12-04",
-      "url": "https://waterservices.usgs.gov/nwis/iv/?format=json&sites=05283500&parameterCd=00065&startDT=2024-11-21&endDT=2024-12-04"
+      "start": "2024-11-22",
+      "end": "2024-12-05",
+      "url": "https://waterservices.usgs.gov/nwis/iv/?format=json&sites=05283500&parameterCd=00065&startDT=2024-11-22&endDT=2024-12-05"
     },
     {
       "years_back": 3,
       "status": "ok",
       "points": 1344,
       "daily_points": 14,
-      "start": "2023-11-21",
-      "end": "2023-12-04",
-      "url": "https://waterservices.usgs.gov/nwis/iv/?format=json&sites=05283500&parameterCd=00065&startDT=2023-11-21&endDT=2023-12-04"
+      "start": "2023-11-22",
+      "end": "2023-12-05",
+      "url": "https://waterservices.usgs.gov/nwis/iv/?format=json&sites=05283500&parameterCd=00065&startDT=2023-11-22&endDT=2023-12-05"
     }
   ],
   "dock_references": [
