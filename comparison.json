@@ -1,10 +1,9 @@
 {
-  "generated_at": "2026-12-11T22:47:56.600912Z",
+  "generated_at": "2026-12-12T21:29:03.925592Z",
   "site": "05283500",
   "parameter": "00065",
   "days": 14,
   "labels": [
-    "11/28",
     "11/29",
     "11/30",
     "12/1",
@@ -17,27 +16,11 @@
     "12/8",
     "12/9",
     "12/10",
-    "12/11"
+    "12/11",
+    "12/12"
   ],
   "avg": [
-    4.38,
-    4.39,
-    4.42,
-    4.49,
-    4.4,
-    4.48,
-    4.54,
-    4.42,
-    4.54,
-    4.55,
-    4.52,
-    4.48,
-    4.4,
-    4.39
-  ],
-  "min": [
-    4.22,
-    4.26,
+    4.37,
     4.33,
     4.28,
     4.21,
@@ -46,63 +29,77 @@
     4.27,
     4.41,
     4.4,
-    4.35,
-    4.4,
+    4.45,
+    4.48,
+    4.39,
+    4.23,
+    4.37
+  ],
+  "min": [
+    4.37,
+    4.33,
+    4.28,
+    4.21,
     4.29,
-    4.23
+    4.28,
+    4.27,
+    4.41,
+    4.4,
+    4.45,
+    4.48,
+    4.39,
+    4.23,
+    4.37
   ],
   "max": [
-    4.59,
-    4.54,
-    4.54,
-    4.78,
-    4.59,
-    4.71,
-    4.9,
-    4.54,
-    4.74,
-    4.81,
-    4.75,
-    4.57,
-    4.52,
-    4.52
+    4.37,
+    4.33,
+    4.28,
+    4.21,
+    4.29,
+    4.28,
+    4.27,
+    4.41,
+    4.4,
+    4.45,
+    4.48,
+    4.39,
+    4.23,
+    4.37
   ],
-  "successes": 3,
-  "failures": 0,
+  "successes": 1,
+  "failures": 2,
   "window_details": [
     {
       "years_back": 1,
       "status": "ok",
       "points": 1341,
       "daily_points": 14,
-      "start": "2025-11-28",
-      "end": "2025-12-11",
-      "url": "https://waterservices.usgs.gov/nwis/iv/?format=json&sites=05283500&parameterCd=00065&startDT=2025-11-28&endDT=2025-12-11"
+      "start": "2025-11-29",
+      "end": "2025-12-12",
+      "url": "https://waterservices.usgs.gov/nwis/iv/?format=json&sites=05283500&parameterCd=00065&startDT=2025-11-29&endDT=2025-12-12"
     },
     {
       "years_back": 2,
-      "status": "ok",
-      "points": 1338,
-      "daily_points": 14,
-      "start": "2024-11-28",
-      "end": "2024-12-11",
-      "url": "https://waterservices.usgs.gov/nwis/iv/?format=json&sites=05283500&parameterCd=00065&startDT=2024-11-28&endDT=2024-12-11"
+      "status": "failed",
+      "error": "HTTP Error 503: ",
+      "start": "2024-11-29",
+      "end": "2024-12-12"
     },
     {
       "years_back": 3,
-      "status": "ok",
-      "points": 1344,
-      "daily_points": 14,
-      "start": "2023-11-28",
-      "end": "2023-12-11",
-      "url": "https://waterservices.usgs.gov/nwis/iv/?format=json&sites=05283500&parameterCd=00065&startDT=2023-11-28&endDT=2023-12-11"
+      "status": "failed",
+      "error": "HTTP Error 503: ",
+      "start": "2023-11-29",
+      "end": "2023-12-12"
     }
   ],
   "dock_references": [
     {
       "date": "2026-06-03",
       "label": "Dock move 26-01",
-      "level": 4.48
+      "level": null,
+      "error": "HTTP Error 503: "
     },
     {
       "date": "2026-06-28",
